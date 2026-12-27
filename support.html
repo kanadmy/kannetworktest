@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101b31">
+<title>Kan Network Test Support</title>
+<style>
+:root{color-scheme:light dark;--bg:#f3f6fb;--panel:#fff;--text:#17233a;--muted:#66738a;--line:#e1e7f0;--accent:#2865c7;--accent-bg:#eaf1ff}
+@media(prefers-color-scheme:dark){:root{--bg:#091321;--panel:#111e30;--text:#edf3ff;--muted:#a6b3c8;--line:#26364c;--accent:#8db5ff;--accent-bg:#1b3151}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{width:min(720px,100%);margin:0 auto;padding:28px 20px 64px}
+nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:8px 0 30px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--text);font-weight:750;letter-spacing:-.02em;text-decoration:none}
+.mark{display:grid;place-items:center;width:38px;height:38px;border-radius:12px;background:linear-gradient(145deg,#2865c7,#4c8ee8);color:white;font-size:19px}
+nav .links{display:flex;gap:18px;font-size:14px}a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.hero{padding:34px 28px;border:1px solid var(--line);border-radius:24px;background:var(--panel)}
+.eyebrow{font-size:12px;font-weight:750;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+h1{font-size:clamp(30px,7vw,42px);line-height:1.12;letter-spacing:-.04em;margin:10px 0 12px;color:var(--text)}
+.lead{font-size:17px;color:var(--muted);margin:0;max-width:560px}
+h2{font-size:19px;letter-spacing:-.02em;margin:0 0 7px;color:var(--text)}
+section{padding:22px 0;border-bottom:1px solid var(--line)}section:last-of-type{border:0}
+section p{margin:0;color:var(--muted)}.item{display:flex;gap:15px;align-items:flex-start}
+.icon{flex:0 0 38px;height:38px;border-radius:12px;background:var(--accent-bg);display:grid;place-items:center;color:var(--accent);font-size:17px;font-weight:700}
+.note{margin-top:22px;padding:17px 18px;border-radius:16px;background:var(--accent-bg);color:var(--text)}
+footer{padding-top:28px;color:var(--muted);font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:480px){nav{align-items:flex-start}.links{flex-direction:column;gap:4px!important;text-align:right}.hero{padding:26px 22px}}
+</style>
+</head>
+<body>
+<main>
+<nav aria-label="Main navigation">
+  <a class="brand" href="index.html"><span class="mark">K</span><span>Kan Network Test</span></a>
+  <div class="links"><a href="privacy.html">Privacy Policy</a><a href="support.html" aria-current="page">Support</a></div>
+</nav>
+<header class="hero">
+  <div class="eyebrow">Help center</div>
+  <h1>Kan Network Test Support</h1>
+  <p class="lead">Guidance for checking your connection, finding devices on your local network, and understanding diagnostic reports.</p>
+</header>
+<section>
+  <div class="item"><div class="icon">⌁</div><div><h2>Local Network permission</h2><p>Device discovery needs access to your local network. If the scan cannot find devices, open iPhone Settings → Kan Network Test → Local Network and allow access, then return to the app and scan again.</p></div></div>
+</section>
+<section>
+  <div class="item"><div class="icon">⌕</div><div><h2>Some devices are missing</h2><p>Make sure your iPhone and the devices you expect to find are connected to the same Wi-Fi network. Some routers isolate wireless clients, and some devices do not respond to local discovery. A device may be online without appearing in the scan.</p></div></div>
+</section>
+<section>
+  <div class="item"><div class="icon">↗</div><div><h2>Speed test results vary</h2><p>Results depend on the selected test server, Wi-Fi signal, mobile coverage, VPN, and other network activity. For a useful comparison, run tests under similar conditions and avoid large downloads or uploads during the test.</p></div></div>
+</section>
+<section>
+  <div class="item"><div class="icon">▤</div><div><h2>Sharing a diagnostic report</h2><p>You can export a report and share it with your internet provider or technical support team. Review it before sharing: it may include network details, provider information, website addresses, and route information. IP addresses are hidden by default where supported.</p></div></div>
+</section>
+<section>
+  <div class="item"><div class="icon">◈</div><div><h2>Privacy and data</h2><p>Kan Network Test does not send your saved device list or diagnostic history to the developer. Reports leave your device only when you choose to share them. The app contacts third-party services to perform network checks; see the <a href="privacy.html">Privacy Policy</a> for details.</p></div></div>
+</section>
+<section>
+  <div class="item"><div class="icon">✉</div><div><h2>Contact</h2><p>Found a problem or have an idea? <a href="https://github.com/YOUR-USERNAME/kannetworktest/issues/new">Open an issue on GitHub</a> and describe what happened, your iOS version and the network type (Wi-Fi, cellular, VPN). Please don't include passwords or other personal data.</p></div></div>
+</section>
+<div class="note"><strong>Tip:</strong> If you contact your internet provider, attach a recent diagnostic report and describe which network you were using (Wi-Fi, cellular, or VPN).</div>
+<footer><span>Kan Network Test · Support</span><a href="privacy.html">Privacy Policy</a></footer>
+</main>
+</body>
+</html>
